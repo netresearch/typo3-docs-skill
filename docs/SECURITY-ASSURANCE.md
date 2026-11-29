@@ -14,7 +14,7 @@ This document states what a user can expect from this repository in terms of sec
 | Scripts | `skills/typo3-docs/scripts/*.sh`, `skills/typo3-docs/scripts/validate_headings.py` | On the user's machine, in the extension directory the user runs them from. |
 | Checkpoints | `skills/typo3-docs/checkpoints.yaml` | Only when an assessment tool runs them in a user's project. |
 | Plugin hook | `hooks/hooks.json`, `scripts/validate_rst.py` | In a Claude Code session that has the plugin installed, before every `Write` and `Edit`. |
-| Repository checks | `Build/Scripts/check-plugin-version.sh`, `Build/hooks/pre-push`, `scripts/verify-harness.sh`, `tests/*` | In this repository's CI and on contributors' machines. |
+| Repository checks | `Build/Scripts/check-plugin-version.sh`, `Build/hooks/pre-push`, `tests/*` | In this repository's CI and on contributors' machines. |
 
 The repository ships no server component, no container image and no code that runs inside a TYPO3 installation. It stores nothing and handles no accounts. It holds no credentials; `extract-repo-metadata.sh` uses whatever `gh` or `glab` login the user already has.
 
