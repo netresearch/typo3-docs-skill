@@ -3,13 +3,13 @@
     "replace": {
         "netresearch/agent-typo3-docs": "self.version"
     },
-    "description": "Netresearch AI skill for TYPO3 extension documentation following official standards",
+    "description": "Lufox AI skill for TYPO3 extension documentation following official standards",
     "type": "ai-agent-skill",
     "license": "(MIT AND CC-BY-SA-4.0)",
     "authors": [
         {
-            "name": "Netresearch DTT GmbH",
-            "homepage": "https://www.netresearch.de/",
+            "name": "Lufox Digital GmbH",
+            "homepage": "https://www.lufox.de/",
             "role": "Manufacturer"
         }
     ],
