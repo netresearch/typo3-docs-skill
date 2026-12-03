@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Check that guides.xml <project> release matches the ext_emconf.php version and
 # <project> version matches its major.minor (the full version is accepted too).

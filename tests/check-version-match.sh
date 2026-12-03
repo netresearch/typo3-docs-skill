@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # tests/check-version-match.sh — behaviour of
 # skills/typo3-docs/scripts/check-version-match.sh against guides.xml files of

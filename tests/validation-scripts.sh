@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # tests/validation-scripts.sh — behaviour of the validation and rendering
 # scripts in skills/typo3-docs/scripts/ that tests/checkpoint-scripts.sh does

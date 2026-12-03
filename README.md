@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # TYPO3 Documentation Skill
 
@@ -38,7 +38,7 @@ This skill provides guidance for working with TYPO3 extension documentation in r
 
 ### Marketplace (Recommended)
 
-Add the [Netresearch marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
+Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
 
 ```bash
 # Claude Code
@@ -378,7 +378,7 @@ In CI, the Tests workflow (`.github/workflows/tests.yml`) runs every `tests/**/*
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
 - [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and disputes resolved, and continuity.
 - [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
@@ -403,6 +403,9 @@ This project uses split licensing:
 - **Content** (skill definitions, documentation, references): [CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0)
 
 See the individual license files for full terms.
+
+Copyright (c) 2025-2026 [Lufox Digital GmbH](https://www.lufox.de/)
+
 ## Support
 
 **Issues and Questions:**
@@ -411,17 +414,7 @@ See the individual license files for full terms.
 
 ## Credits
 
-Created by Netresearch DTT GmbH for the TYPO3 community.
-
 Based on:
 - [TYPO3 Official Documentation Standards](https://docs.typo3.org/m/typo3/docs-how-to-document/main/en-us/)
 - [Anthropic Skill Creator](https://github.com/anthropics/skills/tree/main/skill-creator)
 - Real-world usage in [RTE CKEditor Image Extension](https://github.com/netresearch/t3x-rte_ckeditor_image)
-
----
-
-**Maintained By:** Netresearch DTT GmbH
-
----
-
-**Made with ❤️ for Open Source by [Netresearch](https://www.netresearch.de/)**
