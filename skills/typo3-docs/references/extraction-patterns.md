@@ -392,9 +392,9 @@ Configuration/TypoScript.rst:
 **Commands:**
 
 ```bash
-gh api repos/netresearch/t3x-rte_ckeditor_image
-gh api repos/netresearch/t3x-rte_ckeditor_image/releases
-gh api repos/netresearch/t3x-rte_ckeditor_image/contributors
+gh api repos/lufox-digital/t3x-rte_ckeditor_image
+gh api repos/lufox-digital/t3x-rte_ckeditor_image/releases
+gh api repos/lufox-digital/t3x-rte_ckeditor_image/contributors
 ```
 
 **Extracted Data:**
