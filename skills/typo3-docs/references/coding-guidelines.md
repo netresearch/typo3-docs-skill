@@ -4,7 +4,7 @@
 # RST Coding Guidelines
 
 Working summary of the TYPO3 documentation coding standards, plus the
-labelled Netresearch deltas. **The canonical source is the official manual —
+labelled Lufox deltas. **The canonical source is the official manual —
 on conflict it wins; report the drift instead of enforcing a stale copy**
 (see `canonical-sources.md`):
 
@@ -13,7 +13,7 @@ on conflict it wins; report the drift instead of enforcing a stale copy**
 
 ## .editorconfig `[NR policy]`
 
-Upstream ships a sample `.editorconfig`; Netresearch makes it mandatory:
+Upstream ships a sample `.editorconfig`; Lufox makes it mandatory:
 every `Documentation/` folder **must** contain one to enforce consistent
 formatting:
 
@@ -176,9 +176,9 @@ Correct: spaces only
 
 ## No Email Addresses in Documentation `[NR policy]`
 
-**This is a deliberate Netresearch policy, stricter than upstream.** The
+**This is a deliberate Lufox policy, stricter than upstream.** The
 official guides.xml reference explicitly allows `mailto:` for
-`project-contact` (it is even the documented example). Netresearch forbids it
+`project-contact` (it is even the documented example). Lufox forbids it
 anyway — do not present this rule as a TYPO3 standard.
 
 **NEVER** include email addresses (`mailto:` links or raw email addresses) in public documentation. This applies to:

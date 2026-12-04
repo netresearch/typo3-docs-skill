@@ -3,7 +3,7 @@
 
 # guides.xml Configuration Reference
 
-Working reference for `Documentation/guides.xml`, with labelled Netresearch
+Working reference for `Documentation/guides.xml`, with labelled Lufox
 deltas. Canonical source (wins on conflict — see `canonical-sources.md`):
 [guides.xml reference](https://docs.typo3.org/m/typo3/docs-how-to-document/main/en-us/Reference/GuidesXml.html)
 
@@ -156,7 +156,7 @@ TYPO3-specific theme configuration. The `class` attribute loads the TYPO3 docume
 
 #### Required Attributes `[NR policy]`
 
-The REQUIRED grading below is **Netresearch policy** (a completeness bar for
+The REQUIRED grading below is **Lufox policy** (a completeness bar for
 our extensions); upstream treats these as optional settings. The following
 `<extension>` attributes are REQUIRED on every `guides.xml`. Omitting any of
 these is a documentation defect.
@@ -174,7 +174,7 @@ these is a documentation defect.
 
 **NEVER use `mailto:` for `project-contact`.** `[NR policy]` Upstream
 explicitly allows an email address here — `mailto:documentation@typo3.org` is
-the documented example — but Netresearch forbids email addresses in public
+the documented example — but Lufox forbids email addresses in public
 documentation (spam, PII). Use a GitHub Issues or Discussions URL instead. Do
 not present this as a TYPO3 rule.
 

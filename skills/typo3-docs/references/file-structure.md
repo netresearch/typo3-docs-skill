@@ -49,7 +49,7 @@ project-root/
 ## Page Length Limits `[heuristic]`
 
 **Aim for at most ~250 lines per RST file; split longer pages into
-sub-pages.** This is a Netresearch quality heuristic for focused,
+sub-pages.** This is a Lufox quality heuristic for focused,
 navigable pages — **no upstream limit exists**, so never present it as a
 TYPO3 standard or reject content solely for exceeding it.
 

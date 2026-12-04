@@ -194,7 +194,7 @@ mechanical:
     severity: warning
     desc: "No mailto: links; use GitHub Issues/Discussions URLs (NR policy — upstream explicitly allows mailto for project-contact)"
     provenance: org-policy
-    source: "Netresearch: no email addresses in public docs (spam/PII); upstream allows them — https://docs.typo3.org/m/typo3/docs-how-to-document/main/en-us/Reference/GuidesXml.html"
+    source: "Lufox: no email addresses in public docs (spam/PII); upstream allows them — https://docs.typo3.org/m/typo3/docs-how-to-document/main/en-us/Reference/GuidesXml.html"
     verified: 2026-08-14
 
   # === INDEX.RST IN SUBDIRECTORIES ===
@@ -231,7 +231,7 @@ mechanical:
     severity: info
     desc: "RST pages should stay near ~250 lines; split with toctree (NR heuristic — no upstream limit exists)"
     provenance: heuristic
-    source: "Netresearch quality heuristic; not a TYPO3 standard"
+    source: "Lufox quality heuristic; not a TYPO3 standard"
 
   # === NO TABS IN RST ===
   # The old pattern also globbed `Documentation/**/*.rst`, which needs globstar
@@ -546,7 +546,7 @@ mechanical:
     severity: warning
     desc: "every setting declared in ext_conf_template.txt is mentioned in Documentation/"
     provenance: heuristic
-    source: "Netresearch quality criterion; measured 0-100% across 11 t3x repos with settings"
+    source: "Lufox quality criterion; measured 0-100% across 11 t3x repos with settings"
     verified: 2026-08-19
 
   # Mirrors scripts/check-confval-completeness.sh.
@@ -589,7 +589,7 @@ mechanical:
     severity: warning
     desc: "every confval states both :type: and :default: — depth per option instead of number of options"
     provenance: heuristic
-    source: "Netresearch quality criterion; measured 20-100% across 15 t3x repos with confvals"
+    source: "Lufox quality criterion; measured 20-100% across 15 t3x repos with confvals"
     verified: 2026-08-19
 
   # Mirrors scripts/check-ui-surface-screenshots.sh, except that the module
@@ -641,7 +641,7 @@ mechanical:
     severity: warning
     desc: "an extension registering a backend module or frontend plugin shows it at least once; only the zero case, because how many screenshots are enough is not mechanically decidable"
     provenance: heuristic
-    source: "Netresearch quality criterion; fires on 8 of 13 t3x repos with a UI surface"
+    source: "Lufox quality criterion; fires on 8 of 13 t3x repos with a UI surface"
     verified: 2026-08-19
 
   # Mirrors scripts/check-screenshot-freshness.sh. The 200-line threshold is
@@ -684,7 +684,7 @@ mechanical:
     severity: info
     desc: "templates and public assets have not changed substantially since the newest screenshot — an outdated screenshot is worse than a missing one"
     provenance: heuristic
-    source: "Netresearch quality criterion; 5 of 6 t3x repos with screenshots currently miss it, which is what a bonus indicator is for"
+    source: "Lufox quality criterion; 5 of 6 t3x repos with screenshots currently miss it, which is what a bonus indicator is for"
     verified: 2026-08-19
 
   # === UNSUPPORTED LITERALINCLUDE OPTIONS ===

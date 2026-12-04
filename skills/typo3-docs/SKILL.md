@@ -8,7 +8,7 @@ compatibility: "Requires uv (runs the Python scripts on Python 3.11 or later), p
 metadata:
   author: Lufox Digital GmbH
   version: "2.20.10"
-  repository: https://github.com/netresearch/typo3-docs-skill
+  repository: https://github.com/lufox-digital/typo3-docs-skill
 allowed-tools: Bash(php:*) Bash(docker:*) Bash(sed:*) Bash(grep:*) Read Write Glob Grep
 ---
 

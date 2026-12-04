@@ -13,11 +13,11 @@ documentation standards. This skill legitimately carries three things:
   upstream on 2026-08-15 and the copy here was pruned the same day. What stays
   is the tell, because upstream describes the trap and not how to notice you
   fell into it,
-- **deliberately stricter Netresearch policy**, labelled as such.
+- **deliberately stricter Lufox policy**, labelled as such.
 
 Everything else is a *reference* to upstream, not a copy. A duplicated
 upstream rule needs justification and evidence; an agent-specific rule needs
-an observed failure mode; a Netresearch rule must be labelled as Netresearch
+an observed failure mode; a Lufox rule must be labelled as Lufox
 policy — anything else is removed or referenced.
 
 ## On conflict, the live upstream page wins
@@ -65,13 +65,13 @@ provenance classes (schema: automated-assessment-skill,
 | Label | Meaning | Price of entry |
 |---|---|---|
 | `[upstream]` | Restates the official manual | Source link; re-verify on any conflict |
-| `[NR policy]` | Deliberate Netresearch rule at or beyond upstream | Named rationale; never presented as "the TYPO3 standard" |
+| `[NR policy]` | Deliberate Lufox rule at or beyond upstream | Named rationale; never presented as "the TYPO3 standard" |
 | `[heuristic]` | Quality preference | Lowest severity; never presented as a normative rule |
 | `[regression]` | Guards an observed agent failure | The observed failure (session/issue/PR) |
 
 Known deliberate deviations from upstream:
 
-| Rule | Upstream says | Netresearch says | Class |
+| Rule | Upstream says | Lufox says | Class |
 |---|---|---|---|
 | `project-contact` / email addresses | `mailto:` explicitly allowed (it is the documented example) | No `mailto:`/email in public docs — spam and PII exposure; use Issues/Discussions URLs | `[NR policy]` |
 | Screenshot format | PNG **or AVIF** | PNG preferred for consistency; AVIF acceptable | `[NR policy]` (soft) |

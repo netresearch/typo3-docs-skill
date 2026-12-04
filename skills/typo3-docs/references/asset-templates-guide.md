@@ -17,7 +17,7 @@ To provide AI assistants with documentation context, copy `assets/AGENTS.md` to 
 
 Upstream says: *before adding a screenshot, consider if one is necessary* —
 each one is ongoing maintenance. There is no upstream "mandatory screenshot"
-rule; the table below is the Netresearch quality bar for topics where a
+rule; the table below is the Lufox quality bar for topics where a
 screenshot usually earns its keep (necessity check still applies):
 
 | Documentation Topic | Screenshot |

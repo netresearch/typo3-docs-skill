@@ -162,7 +162,7 @@ We chose Option 1 because...
 
 Full worked examples (security-decision and configuration-hierarchy ADRs
 following the extended template) live in the nr_llm extension:
-https://github.com/netresearch/t3x-nr-llm — `Documentation/Developer/Adr/`.
+https://github.com/lufox-digital/t3x-nr-llm — `Documentation/Developer/Adr/`.
 This file deliberately does not duplicate them; use the templates above.
 
 ## Best Practices
