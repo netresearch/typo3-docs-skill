@@ -162,7 +162,7 @@ $EM_CONF[$_EXTKEY] = [
     'description' => 'Adds FAL image support to CKEditor for TYPO3',
     'category' => 'be',
     'author' => 'Christian Opitz, Rico Sonntag',
-    'author_email' => 'christian.opitz@netresearch.de',
+    'author_email' => 'christian.opitz@lufox.de',
     'state' => 'stable',
     'version' => '14.0.0',
     'constraints' => [
@@ -186,7 +186,7 @@ CKEditor Rich Text Editor Image Support
 :Extension Key: rte_ckeditor_image
 :Version: 14.0.0
 :Author: Christian Opitz, Rico Sonntag
-:Email: christian.opitz@netresearch.de
+:Email: christian.opitz@lufox.de
 :Status: stable
 
 Adds FAL image support to CKEditor for TYPO3.
@@ -430,7 +430,7 @@ Introduction/Index.rst:
 Repository
 ----------
 
-- GitHub: https://github.com/netresearch/t3x-rte_ckeditor_image
+- GitHub: https://github.com/lufox-digital/t3x-rte_ckeditor_image
 - Issues: 3 open issues
 - Stars: 45
 

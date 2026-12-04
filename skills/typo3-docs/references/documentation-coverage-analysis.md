@@ -152,7 +152,7 @@ Quality Indicators:
 Quality Score: 5/6 = 83%
 ```
 
-**Page length penalty `[heuristic]`:** RST pages exceeding ~250 lines reduce the quality score in this skill's own scoring model (a Netresearch heuristic — no upstream limit exists). Split oversized pages before the documentation can score GOOD or above.
+**Page length penalty `[heuristic]`:** RST pages exceeding ~250 lines reduce the quality score in this skill's own scoring model (a Lufox heuristic — no upstream limit exists). Split oversized pages before the documentation can score GOOD or above.
 
 ### 5. Determine Final Rating
 
@@ -210,7 +210,7 @@ Rating: EXCELLENT for scope
 
 The feature-based scoring proposal for the typo3-conformance skill moved to
 an issue in that repo (it addresses that skill's logic, not this one) — see
-[typo3-conformance-skill#102](https://github.com/netresearch/typo3-conformance-skill/issues/102).
+[typo3-conformance-skill#102](https://github.com/lufox-digital/typo3-conformance-skill/issues/102).
 
 ## Summary
 
